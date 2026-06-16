@@ -1,0 +1,32 @@
+{
+  "product_name": "미니멀 라인 메탈 패브릭 체어 (추론)",
+  "category": "chair",
+  "form": {
+    "ref": "## 1. 형태적 구조",
+    "shape": "미니멀한 외관",
+    "backrest": "일체형 또는 로우백 패브릭 등받이 (추론)",
+    "legs": "가늘고 얇은 금속 소재 프레임 다리 구조",
+    "seat": "부드러운 패브릭 좌판"
+  },
+  "manufacturing": {
+    "ref": "## 2. 제조 공법",
+    "primary_process": "스틸 파이프 벤딩(Bending) 및 성형 합판(Plywood) 고주파 성형 (추론)",
+    "assembly_method": "상하부 분리형 볼트 체결 knock-down 방식 (추론)",
+    "joint_type": "프레임 간 알곤 용접 및 좌판 인서트 너트 고정 (추론)"
+  },
+  "CMF": {
+    "ref": "## 3. CMF 속성",
+    "color": {
+      "primary": "무광 블랙",
+      "secondary": "그린"
+    },
+    "material": {
+      "frame": "금속 (스틸 파이프)",
+      "seat": "패브릭 (고내구성 폴리 혼방 직물)"
+    },
+    "finish": {
+      "frame": "무광 샌드톤 분체도장 (Powder Coating) (추론)",
+      "seat": "부드러운 표면 질감 (Soft-touch 마감) (추론)"
+    }
+  }
+}
